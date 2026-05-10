@@ -7,18 +7,15 @@ CREATE TABLE statements into beautiful, professional database diagrams.
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+test
 
-## ✨ Features
 
-### 🎯 Core Functionality
+te
 
-- **SQL to Diagram**: Instantly convert PostgreSQL CREATE TABLE statements into
-  interactive diagrams
-- **Real-time Parsing**: Live error detection and syntax validation using
-  `sql-parser-cst`
-- **Relationship Mapping**: Automatic detection and visualization of foreign key
-  relationships
-- **Smart Layout**: Auto-arranged diagrams using Dagre layout algorithm
+et
+et
+aet
+
 
 ### 🔧 Developer Experience
 
@@ -221,16 +218,6 @@ for details.
 - [ ] Integration with popular databases
 - [ ] Advanced relationship editing
 - [ ] Custom diagram themes
-
-## 📞 Support
-
-- **Documentation**: Check this README and inline help
-- **Issues**: Report bugs on
-  [GitHub Issues](https://github.com/paripsky/sqlgram/issues)
-- **Discussions**: Join conversations in
-  [GitHub Discussions](https://github.com/paripsky/sqlgram/discussions)
-
-## 🌟 Show Your Support
 
 If sqlgram helps you visualize your database schemas, please consider:
 
